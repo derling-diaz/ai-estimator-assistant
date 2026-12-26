@@ -35,3 +35,7 @@ Small construction companies, handymen, and home-service businesses that current
 ## First version (MVP)
 
 Start simple: a form for job details, a price book of common tasks with labor rates, material cost plus markup, and automatic generation of the estimate document. Add the learning parts later, once enough past-job data is collected.
+
+## Summary
+
+An AI assistant that helps small construction companies create professional estimates the same day, using machine learning from past jobs, material price lookup, and automatic document generation, with the contractor always in control of the final price.
